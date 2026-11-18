@@ -1,0 +1,35 @@
+{
+  "better-comments.tags": [
+    {
+      "tag": "!",
+      "color": "#FF4B4B",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "tag": "*",
+      "color": "#00E676",
+      "bold": true
+    },
+    {
+      "tag": "?",
+      "color": "#00B0FF",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "tag": "TODO",
+      "color": "#FF9100",
+      "bold": true
+    },
+    {
+      "tag": "NOTE",
+      "color": "#E040FB",
+      "bold": true,
+      "italic": true
+    }
+  ]
+}
