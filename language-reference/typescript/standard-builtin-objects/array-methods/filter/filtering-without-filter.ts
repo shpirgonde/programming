@@ -1,4 +1,4 @@
-import { numbers, users } from '../../data/data.ts';
+import { numbers, users } from '../../../data/data.ts';
 
 const isActiveUsers = [];
 

@@ -1,4 +1,4 @@
-import { users } from "../../data/data.ts";
+import { users } from "../../../data/data.ts";
 
 const appraisedUsers = [];
 
