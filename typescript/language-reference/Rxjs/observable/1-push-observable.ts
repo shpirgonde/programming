@@ -13,7 +13,6 @@ const observable = new Observable((subscriber) => {
 });
 
 
-
 console.log("just before subscribe");
 observable.subscribe({
     next(x) {

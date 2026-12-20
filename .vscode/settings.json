@@ -1,0 +1,22 @@
+{
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "keyword.control.flow",
+          "keyword.control.return"
+        ],
+        "settings": {
+          // "foreground": "#FFFF8A",
+          "foreground": "#FFAC1C",
+          // "fontStyle": "italic"
+        }
+      }
+    ]
+  },
+  // "editor.semanticTokenColorCustomizations": {
+  //   "rules": {
+  //     "keyword.controlFlow": "#FFFF8A"
+  //   }
+  // }
+}
